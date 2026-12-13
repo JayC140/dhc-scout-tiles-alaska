@@ -1,0 +1,27 @@
+{
+ "minzoom": 5,
+ "maxzoom": 11,
+ "bounds": [
+  -160.3,
+  18.86,
+  -154.75,
+  22.29
+ ],
+ "layers": [
+  "land",
+  "elk",
+  "gr",
+  "cpw",
+  "wia",
+  "wild",
+  "mvum",
+  "fire",
+  "pvt",
+  "acc",
+  "accl",
+  "trk",
+  "trl"
+ ],
+ "tiles": 175,
+ "built": "2026-12-13"
+}
