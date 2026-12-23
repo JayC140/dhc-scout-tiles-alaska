@@ -7,3 +7,6 @@
 
 /:st/v/*
   Content-Type: application/x-protobuf
+
+/cell/*/*/*
+  Content-Type: application/x-protobuf

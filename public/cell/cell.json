@@ -1,0 +1,19 @@
+{
+ "layer": "cell",
+ "minzoom": 5,
+ "maxzoom": 10,
+ "carriers": {
+  "x": "any of the three",
+  "a": "AT&T",
+  "t": "T-Mobile",
+  "v": "Verizon"
+ },
+ "source": "FCC Broadband Data Collection, Mobile Voice coverage, June 30, 2026 filing (H3 resolution 9)",
+ "area_km2": {
+  "x": 2611974,
+  "a": 2228258,
+  "t": 1889420,
+  "v": 2318496
+ },
+ "tiles": 5113
+}
