@@ -8,5 +8,5 @@
 /:st/v/*
   Content-Type: application/x-protobuf
 
-/cell/*/*/*
+/cell/:z/:x/*
   Content-Type: application/x-protobuf
